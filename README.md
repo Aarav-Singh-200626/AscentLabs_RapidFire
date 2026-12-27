@@ -2,18 +2,26 @@
 
 Test your chess knowledge, one question at a time.
 
-Rapid Fire is a chess and general knowledge quiz application developed as part of my internship at Ascent Labs. It features timed questions covering chess knowledge and general knowledge, with a focus on making learning interactive and engaging.
+Rapid Fire is a timed chess quiz developed as part of my internship at Ascent Labs. Each game gives you 10 multiple-choice questions on chess history, famous players and the rules of the game, and you have 3 minutes to answer as many as you can.
 
 Live site: https://aarav-singh-200626.github.io/AscentLabs_RapidFire/
 
+## Screenshots
+
+![Rapid Fire on a laptop, mid-quiz](screenshot.png)
+![Rapid Fire on a laptop, start screen with Top Scores](screenshot2.png)
+
 ## Features
 
-- Interactive quiz with multiple-choice questions
-- Chess knowledge and general knowledge categories
-- Timed questions for a rapid-fire experience
-- Instant feedback on submitted answers
-- Score tracking throughout the quiz
-- Simple and responsive user interface
+- 10 multiple-choice questions per game, shown one at a time
+- 20 questions in total (chess history and personalities, plus chess rules), mixed together each game
+- Questions are shuffled every time you start or play again
+- A 3-minute countdown timer for the whole quiz; the quiz ends when time runs out
+- Instant feedback: the right answer turns green, a wrong pick turns red and the correct answer is shown
+- Score tracked throughout the quiz, with a results screen at the end
+- Play Again resets everything, including the timer
+- Top 5 scores saved in the browser (localStorage), shown on the start screen after your first game
+- Responsive layout for laptops and phones
 
 ## How to run
 
@@ -35,10 +43,11 @@ No installation or build step is required.
 
 | File | Purpose |
 |---|---|
-| `index.html` | Page structure and quiz elements |
+| `index.html` | Page structure: start, quiz and results screens |
 | `styles.css` | Layout, styling and responsive design |
-| `scripts.js` | Quiz logic, questions, timer and score tracking |
+| `scripts.js` | Questions (as an array of objects), quiz logic, timer, shuffle and saved scores |
 | `chessji-logo.png` | Application logo |
+| `screenshot.png`, `screenshot 2.png` | Screenshots used in this README |
 
 ## Built with
 
