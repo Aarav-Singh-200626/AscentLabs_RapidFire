@@ -49,7 +49,7 @@ No installation or build step is required.
 | `styles.css` | Layout, styling and responsive design |
 | `scripts.js` | Questions (as an array of objects), quiz logic, timer, shuffle and saved scores |
 | `chessji-logo.png` | Application logo |
-| `screenshot.png`, `screenshot 2.png` | Screenshots used in this README |
+| `screenshot.png`, `screenshot2.png` | Screenshots used in this README |
 
 ## Built with
 
