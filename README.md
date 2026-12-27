@@ -9,7 +9,9 @@ Live site: https://aarav-singh-200626.github.io/AscentLabs_RapidFire/
 ## Screenshots
 
 ![Rapid Fire on a laptop, mid-quiz](screenshot.png)
-<img src="screenshot2.png" alt="Rapid Fire on a phone, start screen with Top Scores" width="300">
+<p align="center">
+  <img src="screenshot2.png" alt="Rapid Fire on a phone, start screen with Top Scores" width="300">
+</p>
 
 ## Features
 
