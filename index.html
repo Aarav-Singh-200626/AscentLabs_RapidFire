@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChessJi Rapid Fire</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header class="site_header">
+        <img src="chessji-logo.png" alt="ChessJi logo" class="logo">
+        <div class="header_text">
+            <h1>ChessJi <span class="rapid">Rapid Fire</span></h1>
+            <p>Do you know chess well?</p>
+            <p>Test your chess general knowledge &amp; rules in 3 minutes</p>
+        </div>
+    </header>
+
+    <main class="main">
+
+        <section id="start_screen" class="screen">
+            <h2>Ready to play?</h2>
+            <p>10 questions.</p>
+            <p>You have 3 minutes.</p>
+            <p>How many can you get right?</p>
+            <aside id="score_board" class="score_board" hidden>
+                <h3>Top Scores</h3>
+                <ol id="score_list"></ol>
+            </aside>
+            <button type="button" id="start_button">Start Quiz</button>
+        </section>
+
+        <section id="quiz_screen" class="screen" hidden>
+            <div class="quiz_top">
+                <p id="question_count"></p>
+                <p id="timer_text"></p>
+                <p id="score_text"></p>
+            </div>
+
+            <h2 id="question_text"></h2>
+
+            <div id="options_box">
+                <button type="button" class="option_button"></button>
+                <button type="button" class="option_button"></button>
+                <button type="button" class="option_button"></button>
+                <button type="button" class="option_button"></button>
+            </div>
+        </section>
+
+        <section id="result_screen" class="screen" hidden>
+            <h2>Results</h2>
+            <p id="final_score_text"></p>
+            <button type="button" id="restart_button">Play Again</button>
+            <button type="button" id="menu_button">Back to Menu</button>
+        </section>
+
+    </main>
+
+    <footer class="site_footer">
+        <p>Made by <a href="https://github.com/Aarav-Singh-200626/AscentLabs_RapidFire">Aarav Singh</a></p>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+
+</html>
