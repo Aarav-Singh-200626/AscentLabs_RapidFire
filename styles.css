@@ -205,7 +205,8 @@ button {
 
     .score_board {
         position: static;
+        display: block;
+        width: fit-content;
         margin: 0 auto 12px;
-        display: inline-block;
     }
 }
